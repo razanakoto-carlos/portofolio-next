@@ -40,7 +40,7 @@ const jsonLd = {
         addressCountry: "MG",
       },
       affiliation: { "@type": "EducationalOrganization", name: "IS-INFO" },
-      knowsAbout: ["JavaScript", "TypeScript", "React", "Node.js", "Express", "Prisma", "PHP", "Laravel", "PostgreSQL", "Docker"],
+      knowsAbout: ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Express", "Prisma", "PHP", "Laravel", "PostgreSQL", "MongoDB", "Docker"],
       sameAs: SOCIAL_LINKS,
     },
   ],

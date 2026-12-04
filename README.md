@@ -11,7 +11,7 @@ The site is in French and presents my profile, tech stack, projects, experience 
 - **Single-page layout**: Hero, À propos, Tech Stack, Projets, Expérience & Formation, Contact
 - **Dark / light theme**: saved in `localStorage`, applied before first paint (no flash), with a cross-fade via the View Transitions API
 - **Animations**: CSS entrance animations in the hero, scroll-linked reveals and a scroll progress bar (framer-motion); `prefers-reduced-motion` is respected
-- **Projects**: cards with screenshots, tech tags, an expandable description and links to the source code
+- **Projects**: cards with screenshots, tech tags, an expandable description, and links to the source code and live site when available
 - **Contact form**: handled by [Getform](https://getform.io), no backend needed
 - **Downloadable CV** (PDF)
 - **Responsive**: mobile navigation drawer, layouts adapted from phone to desktop
@@ -44,8 +44,8 @@ The site is in French and presents my profile, tech stack, projects, experience 
 **Requirements:** Node.js 20.9 or later, npm.
 
 ```bash
-git clone https://github.com/razanakoto-carlos/portofolio-react.git
-cd portofolio-react
+git clone https://github.com/razanakoto-carlos/portofolio-next.git
+cd portofolio-next
 npm install
 npm run dev
 ```
@@ -86,7 +86,7 @@ src/
 │   └── icon.svg              # Favicon
 ├── App.tsx                   # Page layout (sections, dividers, footer)
 ├── components/               # Sections (Hero, About, Work…) and client components
-├── data/data.ts              # Experience & education timeline
+├── data/data.ts              # Experience & education timelines
 ├── hooks/useTheme.ts         # Dark / light theme state
 ├── lib/site.ts               # Site URL, name, description, social links
 └── assets/                   # Project screenshots
@@ -98,7 +98,7 @@ public/
 
 | To change… | Edit |
 | --- | --- |
-| Projects | `src/components/Work.tsx` (screenshots in `src/assets/`) |
+| Projects | `src/components/Work.tsx` (screenshots in `src/assets/`; `link: null` for a private repo) |
 | Experience & education | `src/data/data.ts` |
 | About text and profile card | `src/components/About.tsx` |
 | Tech stack | `src/components/Techstack.tsx` |

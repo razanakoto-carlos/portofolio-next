@@ -1,13 +1,14 @@
 import React from "react";
+import { projects } from "./Work";
 
 // Profil affiché comme un fichier de code (carte de droite)
 const profile: [key: string, value: string | string[]][] = [
   ["role",      "Développeur FullStack JS"],
   ["location",  "Antananarivo, Madagascar"],
-  ["education", "M2 Informatique"],
-  ["stack",     ["React", "TypeScript", "Node.js", "Laravel"]],
-  ["currently", "Orange Summer Challenge 2026"],
-  ["openTo",    ["freelance", "stage", "CDI"]],
+  ["education", "Master II Génie Logiciel"],
+  ["stack",     ["React", "TypeScript", "Node.js", "Express", "Prisma"]],
+  ["latest",    "Tech Lead · Irooa"],
+  ["openTo",    ["CDI", "stage", "freelance"]],
 ];
 
 const Punct = ({ children }: { children: React.ReactNode }) => (
@@ -54,9 +55,9 @@ function ArrayValue({ items }: { items: string[] }) {
 
 export default function About() {
   const stats = [
-    { num: "5+",  label: "Projets réalisés"    },
-    { num: "1+",  label: "Projet soutenance"   },
-    { num: "∞",   label: "Curiosité"           },
+    { num: "2e",                     label: "Orange Summer Challenge" },
+    { num: String(projects.length),  label: "Projets présentés"       },
+    { num: "M2",                     label: "Génie Logiciel"          },
   ];
 
   return (
@@ -72,63 +73,60 @@ export default function About() {
         À propos de moi
       </h2>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-stretch">
         {/* Texte */}
         <div>
           <p className="text-slate-400 light:text-slate-600 leading-loose mb-4">
-            Étudiant en M2 Informatique, je me spécialise dans le
-            développement web fullstack avec JavaScript/TypeScript, React,
-            Node.js et PHP/Laravel.
+            Développeur Full-Stack JavaScript en Master II Génie Logiciel. Je
+            conçois des API REST sécurisées avec Node.js, Express et Prisma, et
+            des interfaces React / TypeScript.
           </p>
           <p className="text-slate-400 light:text-slate-600 leading-loose mb-4">
-            J'aime construire des projets concrets — des interfaces réactives
-            jusqu'aux APIs robustes. Curieux et autonome, je cherche à
-            transformer chaque projet en opportunité d'apprentissage.
+            <strong className="font-semibold text-slate-200 light:text-slate-800">Tech Lead d'Irooa</strong>{" "}
+            (2e place à l'Orange Summer Challenge 2026) et ancien stagiaire
+            développeur web à l'INSTAT Madagascar. Je recherche un poste de
+            développeur Full-Stack junior.
           </p>
           <p className="text-slate-500 leading-loose font-mono text-sm">
-            📍 Antananarivo, Madagascar
+            <span className="block">📍 Antananarivo, Madagascar</span>
+            <span className="block">🌐 Malagasy · Français · Anglais</span>
           </p>
 
           {/* Stats */}
-          <div className="flex flex-wrap gap-3 sm:gap-4 mt-8">
+          <div className="grid grid-cols-3 gap-3 sm:gap-4 mt-8">
             {stats.map(({ num, label }) => (
               <div
                 key={label}
-                className="bg-white/3 border border-white/10 rounded-xl px-5 py-4 text-center hover:border-emerald-400/30 light:bg-white light:border-slate-200 light:shadow-sm light:hover:border-emerald-500/40 transition-colors duration-300"
+                className="bg-white/3 border border-white/10 rounded-xl px-2 sm:px-4 py-4 text-center hover:border-emerald-400/30 light:bg-white light:border-slate-200 light:shadow-sm light:hover:border-emerald-500/40 transition-colors duration-300"
               >
-                <p className="text-2xl font-bold text-white light:text-slate-900">
-                  {num.includes("+") ? (
-                    <>
-                      {num.replace("+", "")}
-                      <span className="text-emerald-400 light:text-emerald-600">+</span>
-                    </>
-                  ) : (
-                    <span className="text-emerald-400 light:text-emerald-600">{num}</span>
-                  )}
+                <p className="text-2xl font-bold text-emerald-400 light:text-emerald-600">
+                  {num}
                 </p>
-                <p className="text-xs text-slate-500 mt-1 whitespace-nowrap">{label}</p>
+                <p className="text-xs text-slate-500 mt-1 text-balance">{label}</p>
               </div>
             ))}
           </div>
         </div>
         {/* Carte « fichier de code » : le profil en bref */}
-        <div className="w-full bg-white/3 border border-white/10 light:bg-white light:border-slate-200 light:shadow-sm rounded-2xl overflow-hidden">
+        <div className="w-full h-full flex flex-col bg-white/3 border border-white/10 light:bg-white light:border-slate-200 light:shadow-sm rounded-2xl overflow-hidden">
           <div className="flex items-center gap-2 px-5 py-3 border-b border-white/10 light:border-slate-200">
             <span aria-hidden="true" className="w-2.5 h-2.5 rounded-full bg-white/10 light:bg-slate-200" />
             <span aria-hidden="true" className="w-2.5 h-2.5 rounded-full bg-white/10 light:bg-slate-200" />
             <span aria-hidden="true" className="w-2.5 h-2.5 rounded-full bg-white/10 light:bg-slate-200" />
-            <span className="ml-2 font-mono text-xs text-slate-500">about.ts</span>
+            <span className="ml-2 font-mono text-xs sm:text-sm text-slate-500">about.ts</span>
           </div>
 
           {/* Version lisible pour les lecteurs d'écran ; le code est visuel */}
           <p className="sr-only">
-            Carlos Razanakoto, développeur FullStack JS à Antananarivo, Madagascar. Étudiant en
-            M2 Informatique. Stack : React, TypeScript, Node.js, Laravel. Actuellement à
-            l'Orange Summer Challenge 2026. Ouvert aux missions freelance, stages et CDI.
+            Carlos Razanakoto, développeur FullStack JS à Antananarivo, Madagascar. Master II
+            Génie Logiciel. Stack : React, TypeScript, Node.js, Express, Prisma. Dernier rôle :
+            Tech Lead d'Irooa, 2e place de l'Orange Summer Challenge 2026. Langues : malagasy
+            (maternelle), français et anglais (intermédiaire). Ouvert aux postes en CDI, aux
+            stages et aux missions freelance.
           </p>
           <pre
             aria-hidden="true"
-            className="p-4 sm:p-6 font-mono text-xs sm:text-sm leading-relaxed text-slate-300 light:text-slate-700 whitespace-pre-wrap break-words"
+            className="flex-1 flex flex-col justify-center p-4 sm:p-6 lg:p-7 font-mono text-xs sm:text-sm lg:text-[15px] leading-relaxed lg:leading-normal text-slate-300 light:text-slate-700 whitespace-pre-wrap break-words"
           >
             <code>
               <span className="text-indigo-400 light:text-indigo-600">const</span>{" "}
@@ -155,4 +153,4 @@ export default function About() {
       </div>
     </section>
   );
-}
+}

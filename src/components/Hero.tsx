@@ -56,7 +56,7 @@ export default function Hero() {
           </h1>
 
           <p style={fadeUp(2)} className="hero-fade-up font-mono text-lg sm:text-2xl text-slate-300 light:text-slate-700 mb-6">
-            <span className="sr-only">Développeur FullStack JS, Frontend et Backend</span>
+            <span className="sr-only">Développeur FullStack JS : React, Node.js et TypeScript</span>
             <span aria-hidden="true" className="inline-flex items-baseline gap-2">
               Développeur
               <span className="relative inline-flex overflow-hidden min-w-[12ch]">
@@ -67,9 +67,9 @@ export default function Hero() {
           </p>
 
           <p style={fadeUp(3)} className="hero-fade-up text-slate-400 light:text-slate-600 text-base sm:text-lg leading-relaxed max-w-xl mb-10">
-            Je construis des expériences web robustes et accessibles — des
-            interfaces réactives jusqu'aux APIs bien structurées. Des solutions
-            concrètes, un projet à la fois.
+            Je conçois des API REST sécurisées avec Node.js et des interfaces
+            React / TypeScript. Récemment Tech Lead d'Irooa, 2e place de
+            l'Orange Summer Challenge 2026.
           </p>
 
           <div style={fadeUp(4)} className="hero-fade-up flex flex-col sm:flex-row gap-3 sm:gap-4 mb-10">

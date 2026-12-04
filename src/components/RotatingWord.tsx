@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, MotionConfig, m, useReducedMotion } from "framer-motion";
 
-const words = ["FullStack JS", "Frontend Dev", "Backend Dev"];
+const words = ["FullStack JS", "React · Node.js", "TypeScript"];
 
 export default function RotatingWord() {
   const [index, setIndex] = useState(0);
