@@ -1,5 +1,5 @@
 import React from "react";
-import { FaLinkedin, FaGitSquare, FaFacebook } from "react-icons/fa";
+import { FaLinkedin, FaGithub, FaFacebook } from "react-icons/fa";
 
 export default function Footer() {
   return (
@@ -21,7 +21,7 @@ export default function Footer() {
           className="hover:text-emerald-400 light:hover:text-emerald-600 transition-colors duration-200"
           aria-label="GitHub"
         >
-          <FaGitSquare />
+          <FaGithub />
         </a>
         <a
           href="https://www.facebook.com/carlos.dev.24"
@@ -39,8 +39,8 @@ export default function Footer() {
         {" "}· 2026
       </p>
       <p className="font-mono text-slate-700 light:text-slate-500 text-[11px] mt-1">
-        React · Tailwind CSS
+        Next.js · Tailwind CSS
       </p>
     </footer>
   );
-}
+}

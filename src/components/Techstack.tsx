@@ -1,27 +1,26 @@
-import React from "react";
-import { SiReact, SiNodedotjs, SiPostgresql, SiGit } from "react-icons/si";
+import { SiReact } from "react-icons/si";
 import { FaServer, FaDatabase, FaTools } from "react-icons/fa";
 
 const stack = [
   {
     icon: <SiReact className="text-cyan-400 light:text-cyan-600" size={28} />,
     name: "Frontend",
-    techs: ["React", "TypeScript", "Tailwind CSS"],
+    techs: ["React", "Next.js", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "Zustand", "TanStack Query", "HTML5 / CSS3"],
   },
   {
     icon: <FaServer className="text-emerald-400 light:text-emerald-600" size={26} />,
     name: "Backend",
-    techs: ["Node.js", "Express", "Prisma", "PHP", "Laravel"],
+    techs: ["Node.js", "Express", "API REST", "JWT", "OAuth (Google)", "PHP", "Laravel"],
   },
   {
     icon: <FaDatabase className="text-indigo-400 light:text-indigo-500" size={26} />,
-    name: "Base de données",
-    techs: ["MongoDB","PostgreSQL", "MySQL", "SQLite"],
+    name: "Bases de données",
+    techs: ["PostgreSQL", "MySQL", "MongoDB", "Prisma ORM"],
   },
   {
     icon: <FaTools className="text-amber-400 light:text-amber-600" size={24} />,
-    name: "Outils & Pratiques",
-    techs: ["Git", "Docker", "REST API", "JWT", "OAuth2", "Figma"],
+    name: "Outils & Conception",
+    techs: ["Git / GitHub", "Docker", "Postman", "Vercel", "Architecture en couches", "MVC", "Merise", "UML"],
   },
 ];
 
@@ -46,8 +45,8 @@ export default function TechStack() {
               transition-all duration-300
             "
           >
-            <span className="text-2xl mb-3 block">{icon}</span>
-            <p className="font-semibold text-white light:text-slate-900 text-sm mb-3">{name}</p>
+            <span aria-hidden="true" className="text-2xl mb-3 block">{icon}</span>
+            <h3 className="font-semibold text-white light:text-slate-900 text-sm mb-3">{name}</h3>
             <div className="flex flex-wrap gap-1.5">
               {techs.map((tech) => (
                 <span
@@ -63,4 +62,4 @@ export default function TechStack() {
       </div>
     </section>
   );
-}
+}

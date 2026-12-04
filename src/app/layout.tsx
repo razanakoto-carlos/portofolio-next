@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     "développeur FullStack",
     "développeur web",
     "React",
+    "Next.js",
     "Node.js",
     "TypeScript",
     "Laravel",

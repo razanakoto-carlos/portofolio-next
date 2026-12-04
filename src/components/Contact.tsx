@@ -19,9 +19,9 @@ export default function Contact() {
               Connectons-nous
             </h3>
             <p className="text-slate-400 light:text-slate-600 text-sm leading-relaxed">
-              Disponible pour des missions freelance, des stages ou des
-              opportunités en CDI. N'hésitez pas à me contacter — je réponds
-              sous 24h.
+              À la recherche d'un poste de développeur Full-Stack junior (CDI),
+              je reste aussi ouvert aux stages et aux missions freelance.
+              N'hésitez pas à me contacter — je réponds sous 24h.
             </p>
           </div>
 

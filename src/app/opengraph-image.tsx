@@ -32,7 +32,7 @@ export default function OpengraphImage() {
           Développeur <span style={{ color: "#34d399", marginLeft: 14 }}>FullStack JS</span>
         </div>
         <div style={{ display: "flex", color: "#64748b", fontSize: 28, marginTop: 56 }}>
-          React · Node.js · TypeScript · Laravel — Antananarivo, Madagascar
+          React · Next.js · Node.js · TypeScript — Antananarivo, Madagascar
         </div>
       </div>
     ),
